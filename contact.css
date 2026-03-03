@@ -1,0 +1,195 @@
+/* 🌌 PARTICLE BACKGROUND */
+#particles {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    animation: fadeInBody 1.2s ease-in-out;
+}
+
+/* Fade Animation */
+@keyframes fadeInBody {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 60px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(10px);
+}
+
+nav h2 {
+    color: #00f5ff;
+    font-size: 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+.active {
+    color: #00f5ff;
+}
+
+.logout {
+    background: #ff4d4d;
+    padding: 6px 15px;
+    border-radius: 20px;
+}
+
+.logout:hover {
+    background: #ff1a1a;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+    padding: 20px;
+}
+
+/* Glass Card */
+.contact-card {
+    background: rgba(255,255,255,0.08);
+    padding: 40px;
+    border-radius: 20px;
+    width: 400px;
+    text-align: center;
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    animation: floatCard 4s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes floatCard {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+.contact-card h1 {
+    margin-bottom: 10px;
+    font-size: 28px;
+    background: linear-gradient(to right, #00f5ff, #00ff95);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.subtitle {
+    margin-bottom: 25px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* FORM INPUTS */
+form input,
+form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    transition: 0.3s;
+}
+
+form input:focus,
+form textarea:focus {
+    box-shadow: 0 0 12px #00f5ff;
+    transform: scale(1.03);
+}
+
+form textarea {
+    resize: none;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 30px;
+    border: none;
+    font-weight: bold;
+    background: linear-gradient(45deg, #00f5ff, #00ff95);
+    cursor: pointer;
+    transition: 0.3s;
+    animation: pulse 2s infinite;
+}
+
+button:hover {
+    transform: scale(1.08);
+}
+
+/* Button pulse */
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(0,245,255, 0.6); }
+    70% { box-shadow: 0 0 0 15px rgba(0,245,255, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(0,245,255, 0); }
+}
+
+/* Success message */
+.success-msg {
+    margin-top: 15px;
+    color: #00ff95;
+    display: none;
+    animation: fadeSuccess 0.8s ease-in-out forwards;
+}
+
+@keyframes fadeSuccess {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* FOOTER */
+footer {
+    margin-top: 80px;
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.7;
+    padding-bottom: 20px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 500px){
+    .contact-card {
+        width: 100%;
+    }
+
+    nav {
+        padding: 15px 20px;
+    }
+}

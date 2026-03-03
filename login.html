@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login | SmartGarbage Platform</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="login-container">
+
+    <div class="login-box">
+        <h1 class="title">SmartGarbage Platform</h1>
+
+        <h2>Sign in to Continue</h2>
+        <p class="subtitle">Enter your credentials below</p>
+
+        <input type="text" id="username" placeholder="Username">
+        <input type="password" id="password" placeholder="Password">
+
+        <button onclick="login()">Login</button>
+
+        <p id="error" class="error-msg"></p>
+
+        <p class="footer">
+            Designed by Mani Jnaneswar Bonthu
+        </p>
+    </div>
+
+</div>
+
+<script>
+function login() {
+    const user = document.getElementById("username").value;
+    const pass = document.getElementById("password").value;
+
+    if(user === "bunny" && pass === "333") {
+        localStorage.setItem("loggedIn", "true");
+        window.location.href = "index.html";
+    } else {
+        document.getElementById("error").innerText = "Invalid username or password.";
+    }
+}
+</script>
+
+</body>
+</html>
